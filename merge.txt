@@ -1,0 +1,8 @@
+Hello World!
+This is a dummy file.
+It is used for Python file handling practice.
+Enjoy learning!30
+40
+50
+60
+70
